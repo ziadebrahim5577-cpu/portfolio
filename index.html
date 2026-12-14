@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ziad Ebrahim | Business Student &amp; Aspiring ERP Professional</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Ziad Ebrahim — Business student majoring in Accounting and Information Systems at New Mansoura University, aspiring ERP and Business Process professional."
+  />
+  <meta name="theme-color" content="#15120e" />
+  <meta property="og:title" content="Ziad Ebrahim | Business Student &amp; Aspiring ERP Professional" />
+  <meta
+    property="og:description"
+    content="Portfolio of Ziad Ebrahim — Accounting and Information Systems student focused on ERP systems, business process mapping, and financial analysis."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e4c99b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%2315120e'%3EZE%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Outfit (Display/Headings), Manrope (Body), JetBrains Mono (Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash by applying saved preference before paint (defaults to dark) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("ziad-portfolio-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (e) {
+        /* Fallback to default dark theme */
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand" aria-label="Ziad Ebrahim Home">
+        <span class="brand-mark" aria-hidden="true">ZE</span>
+        <span class="brand-text">Ziad Ebrahim</span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#objective" class="nav-link">Objective</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-centered">
+        <div class="hero-profile reveal">
+          <div class="hero-avatar-ring">
+            <img
+              src="assets/ziad-ebrahim.jpg"
+              alt="Ziad Ebrahim"
+              class="hero-photo"
+              width="190"
+              height="190"
+            />
+          </div>
+
+          <h1 class="hero-title">Ziad Ebrahim</h1>
+          <p class="hero-role">Business Student | Aspiring ERP &amp; Business Process Professional</p>
+
+          <div class="hero-meta">
+            <span class="location-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Tanta, Egypt
+            </span>
+            <span class="status-pill">Accounting &amp; Information Systems</span>
+          </div>
+
+          <p class="hero-intro">
+            Analytical business student focused on Enterprise Resource Planning (ERP) and
+            cross-functional business processes—exploring how finance, operations, and information
+            systems align to improve operational efficiency and organizational performance.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Conceptual Enterprise Process Strip -->
+        <aside class="hero-pillars reveal" aria-label="Core Business Process Focus Areas">
+          <div class="pillar-card">
+            <span class="node-index">01</span>
+            <div>
+              <h3>Finance &amp; Accounting</h3>
+              <p>General ledger clarity &amp; financial reporting</p>
+            </div>
+          </div>
+          <div class="pillar-card">
+            <span class="node-index">02</span>
+            <div>
+              <h3>Operations &amp; Workflows</h3>
+              <p>Order-to-cash &amp; procure-to-pay alignment</p>
+            </div>
+          </div>
+          <div class="pillar-card">
+            <span class="node-index">03</span>
+            <div>
+              <h3>Information Systems</h3>
+              <p>Structured ERP data &amp; decision support</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Bridging Business Fundamentals &amp; Information Systems</h2>
+        </div>
+
+        <div class="about-grid about-grid-reordered">
+          <!-- Education Summary Card & Core Interests -->
+          <div class="about-sidebar reveal">
+            <article class="education-card">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="mono-label">Education</span>
+              <h3>New Mansoura University</h3>
+              <p class="edu-faculty">Faculty of Business</p>
+              <p class="edu-major">Accounting and Information Systems</p>
+              <p class="edu-location">Tanta, Egypt &bull; Undergraduate Student</p>
+            </article>
+
+            <div class="interests-block">
+              <h3 class="interests-title">Core Interests</h3>
+              <ul class="interest-chips" aria-label="Areas of Interest">
+                <li class="chip">ERP Systems</li>
+                <li class="chip">Business Processes</li>
+                <li class="chip">Business Management</li>
+                <li class="chip">Finance</li>
+                <li class="chip">International Politics</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Polished Narrative -->
+          <div class="about-body reveal">
+            <div class="about-prose card-surface">
+              <p>
+                I am a Business student specializing in <strong>Accounting and Information Systems</strong>
+                at the Faculty of Business, New Mansoura University. My academic journey sits at the
+                intersection of financial discipline and modern enterprise technology—a combination that
+                shapes how I study organizations and solve operational problems.
+              </p>
+              <p>
+                At the core of my thinking is a simple principle: organizations perform best when their
+                departments do not operate in silos. I am deeply interested in how <strong>finance,
+                operations, and information systems</strong> connect through well-structured workflows and
+                ERP platforms to eliminate bottlenecks, improve data accuracy, and support smarter
+                management decisions.
+              </p>
+              <p>
+                Through coursework, independent case studies, and continuous self-learning, I am
+                building the analytical and process-mapping foundation needed to help teams turn
+                complex business requirements into clear, reliable systems that create measurable
+                organizational impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities &amp; Knowledge</span>
+          <h2 class="section-title">Skills &amp; Foundational Competencies</h2>
+          <p class="section-subtitle">
+            Academic foundations and practical capabilities developed through university study,
+            analytical coursework, and self-directed learning.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <h3>Business &amp; Finance</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Accounting Fundamentals</li>
+              <li>Financial Statement Analysis</li>
+              <li>Business Management Principles</li>
+              <li>Cost &amp; Operational Awareness</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </div>
+              <h3>Systems &amp; Processes</h3>
+            </div>
+            <ul class="skill-list">
+              <li>ERP Concepts &amp; Module Integration</li>
+              <li>Business Process Mapping</li>
+              <li>Information Systems Fundamentals</li>
+              <li>Workflow &amp; Control Documentation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+              </div>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Microsoft Excel (Formulas, Tables, Analysis)</li>
+              <li>Microsoft Office Suite (Word, PowerPoint)</li>
+              <li>Process Flowcharting &amp; Structured Reporting</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Soft Skills</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Analytical &amp; Systems Thinking</li>
+              <li>Structured Written &amp; Verbal Communication</li>
+              <li>Cross-Functional Collaboration</li>
+              <li>Attention to Detail</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3>Global Awareness</h3>
+            </div>
+            <ul class="skill-list">
+              <li>International Politics &amp; Trade Context</li>
+              <li>Geopolitical Impact on Supply Chains</li>
+              <li>Macroeconomic &amp; Business Environment Analysis</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Academic &amp; Conceptual Work</span>
+          <h2 class="section-title">Featured Student Projects</h2>
+          <p class="section-subtitle">
+            Academic coursework, process case studies, and conceptual analyses demonstrating how I
+            approach ERP integration, business workflows, and financial clarity.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Student / Conceptual Project</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3 class="project-title">ERP Module Integration Walkthrough</h3>
+            <p class="project-desc">
+              Conceptual system study mapping how Finance, Inventory, and Sales modules exchange
+              master data and transactional postings—tracing how a single sales order triggers stock
+              updates, invoicing, and general ledger entries.
+            </p>
+            <div class="project-tags">
+              <span>ERP Concepts</span>
+              <span>Finance &amp; Inventory</span>
+              <span>Data Flow</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Academic Case Study</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3 class="project-title">Order-to-Cash &amp; Procure-to-Pay Process Mapping</h3>
+            <p class="project-desc">
+              End-to-end business process documentation comparing Order-to-Cash (O2C) and
+              Procure-to-Pay (P2P) cycles, highlighting departmental handoffs, approval controls, and
+              common operational bottlenecks.
+            </p>
+            <div class="project-tags">
+              <span>Process Mapping</span>
+              <span>O2C / P2P</span>
+              <span>Internal Controls</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Academic Project</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3 class="project-title">Financial Statement Analysis Case Study</h3>
+            <p class="project-desc">
+              Structured Excel-based evaluation of income statements, balance sheets, and cash flow
+              indicators using liquidity, profitability, and efficiency ratios to translate accounting
+              figures into management insights.
+            </p>
+            <div class="project-tags">
+              <span>Financial Analysis</span>
+              <span>Microsoft Excel</span>
+              <span>Accounting</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Student Research Brief</span>
+              <span class="project-index">04</span>
+            </div>
+            <h3 class="project-title">Global Politics &amp; Business Risk Brief</h3>
+            <p class="project-desc">
+              Analytical research brief examining how international political shifts, trade policies,
+              and regional disruptions affect enterprise supply chains, currency exposure, and
+              cross-border operational planning.
+            </p>
+            <div class="project-tags">
+              <span>International Politics</span>
+              <span>Business Risk</span>
+              <span>Research</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Timeline Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Academic &amp; Growth Timeline</span>
+          <h2 class="section-title">Education &amp; Academic Journey</h2>
+          <p class="section-subtitle">
+            Academic foundation and continuous self-directed development across ERP concepts,
+            business process design, and financial analysis.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-type">Education</span>
+                  <h3>B.A. in Business — Accounting and Information Systems</h3>
+                  <p class="timeline-org">Faculty of Business, New Mansoura University</p>
+                </div>
+                <span class="timeline-date timeline-badge">Undergraduate</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Pursuing core coursework combining financial accounting, managerial decision-making,
+                  and business information systems.
+                </li>
+                <li>
+                  Studying how enterprise data structures and accounting controls support accurate
+                  reporting across business functions.
+                </li>
+                <li>
+                  Applying analytical frameworks to academic case studies in finance, business
+                  management, and operational workflows.
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-type">Self-Directed Study</span>
+                  <h3>ERP Systems &amp; Business Process Architecture</h3>
+                  <p class="timeline-org">Independent Learning &amp; Conceptual Modeling</p>
+                </div>
+                <span class="timeline-date timeline-badge">Ongoing Focus</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Exploring end-to-end enterprise cycles including Order-to-Cash (O2C) and
+                  Procure-to-Pay (P2P) across connected departments.
+                </li>
+                <li>
+                  Mapping how Finance, Inventory, and Sales modules share master data and
+                  transactional records inside modern ERP environments.
+                </li>
+                <li>
+                  Developing clear workflow documentation habits focused on handoffs, internal
+                  controls, and operational clarity.
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-type">Coursework &amp; Research</span>
+                  <h3>Financial Analysis &amp; Global Business Context</h3>
+                  <p class="timeline-org">Academic Projects &amp; Analytical Writing</p>
+                </div>
+                <span class="timeline-date timeline-badge">Academic Focus</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Analyzing income statements, balance sheets, and cash flows in Microsoft Excel
+                  using structured financial ratios.
+                </li>
+                <li>
+                  Examining how international politics and macroeconomic shifts influence supply
+                  chains and organizational risk planning.
+                </li>
+                <li>
+                  Translating quantitative findings into concise, structured briefs and presentations.
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / How I Can Contribute</span>
+          <h2 class="section-title">Areas of Support &amp; Collaboration</h2>
+          <p class="section-subtitle">
+            As an undergraduate student, these represent the structured ways I can contribute to
+            internships, junior project teams, and academic collaborations.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <path d="M14 2v6h6"></path>
+                <path d="M16 13H8M16 17H8M10 9H8"></path>
+              </svg>
+            </div>
+            <h3>Business Process Analysis &amp; Documentation</h3>
+            <p>
+              Mapping current-state workflows, clarifying roles and handoffs across departments, and
+              producing clear process documentation to help identify inefficiencies.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3>ERP Concepts &amp; Systems Support <span class="level-note">(Learning-Level)</span></h3>
+            <p>
+              Supporting functional testing, master data organization, and cross-module process
+              walkthroughs while expanding practical knowledge of ERP environments.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <rect x="7" y="10" width="3" height="7"></rect>
+                <rect x="12" y="6" width="3" height="11"></rect>
+                <rect x="17" y="13" width="3" height="4"></rect>
+              </svg>
+            </div>
+            <h3>Financial &amp; Data Analysis <span class="level-note">(Excel-Based)</span></h3>
+            <p>
+              Organizing datasets, calculating core financial ratios, and building clean Excel
+              summaries to support budgeting, tracking, and management visibility.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="card-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+            </div>
+            <h3>Research &amp; Business Reporting</h3>
+            <p>
+              Synthesizing market trends, operational benchmarks, and geopolitical developments into
+              concise, decision-ready business briefs and presentations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Objective Section -->
+    <section class="section section-objective" id="objective">
+      <div class="container">
+        <div class="objective-banner reveal">
+          <span class="section-eyebrow">06 / Career Objective</span>
+          <blockquote class="objective-statement">
+            &ldquo;To grow into an ERP and business process professional who helps organizations
+            integrate their functions, streamline operations, and elevate performance through
+            well-designed systems and data-driven decisions.&rdquo;
+          </blockquote>
+          <p class="objective-caption">
+            Focused on internships, entry-level learning opportunities, and analytical projects in
+            ERP, business process improvement, and financial systems.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Get In Touch</span>
+          <h2 class="section-title">Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">
+            Based in <strong>Tanta, Egypt</strong> &mdash; open to academic collaborations,
+            learning opportunities, and conversations around ERP systems, business processes, and
+            finance.
+          </p>
+        </div>
+
+        <div class="contact-channels reveal">
+          <a
+            href="https://www.linkedin.com/in/ziad-ebrahim-b39244443/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <svg class="external-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </div>
+            <h3>LinkedIn</h3>
+            <p class="channel-handle">linkedin.com/in/ziad-ebrahim-b39244443</p>
+            <span class="channel-action">View Profile</span>
+          </a>
+
+          <a
+            href="https://wa.me/201030677896"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <svg class="external-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p class="channel-handle">01030677896</p>
+            <span class="channel-action">Chat on WhatsApp</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/zivd__10"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-card"
+          >
+            <div class="channel-top">
+              <span class="social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </span>
+              <svg class="external-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </div>
+            <h3>Instagram</h3>
+            <p class="channel-handle">@zivd__10</p>
+            <span class="channel-action">Follow on Instagram</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; 2026 Ziad Ebrahim. All rights reserved.</p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top of page">
+        Back to top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
